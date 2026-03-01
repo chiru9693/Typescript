@@ -1,0 +1,56 @@
+.log {
+  width: 320px;
+  margin: 60px auto;
+  padding: 25px;
+  background: rosybrown;
+  border-radius: 12px;
+  
+  margin-bottom: 300px;
+
+ 
+}
+
+.log label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.log input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  
+}
+
+.log input:focus {
+  border-color: #007bff;
+  
+}
+
+.log button {
+  width: 100%;
+  padding: 12px;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  
+}
+
+.log button {
+  background-color: #c82333;
+}
+
+
+
+

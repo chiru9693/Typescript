@@ -1,0 +1,47 @@
+.Services {
+    background-color: beige;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  
+}
+
+
+.Services dt {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 35px;
+  color: blue;
+}
+
+
+.Services dd {
+  margin: 10px 0 15px 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: black;
+}
+.Services img {
+  width: 100%;
+  max-width: 350px;
+  display: block;
+  margin: 15px 0 30px 0;
+  border-radius: 12px;
+}
+
+
+@media (max-width: 768px) {
+  .Services {
+    padding: 20px;
+  }
+
+  .Services dt {
+    font-size: 20px;
+  }
+
+  .Services dd {
+    font-size: 15px;
+  }
+
+  
+}

@@ -1,0 +1,74 @@
+
+.Home {
+  padding: 80px 20px;
+  text-align: center;
+  background: rosybrown;
+  color: white;
+  
+}
+
+.Home h1 {
+  font-size: large;
+  margin-bottom: 20px;
+  
+}
+
+
+.Home p {
+  max-width: 850px;
+  margin: 0 auto 40px auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #e2e8f0;
+  
+}
+
+.veh {
+  background-color: white;
+  color: #0f172a;
+  padding: 40px 25px;
+  border-radius: 14px;
+  width: 85%;
+  max-width: 700px;
+  margin: 40px auto;
+  
+}
+
+.veh h1 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+
+.veh p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: royalblue;
+}
+
+
+.thar {
+  display: block;
+  width: 85%;
+  max-width: 1000px;
+  margin: 35px auto 0;
+  border-radius: 14px;
+  
+}
+
+
+
+
+
+  .Home h1 {
+    font-size: 30px;
+  }
+
+  .Home p {
+    font-size: 16px;
+  }
+
+  .veh {
+    width: 95%;
+  }
+
